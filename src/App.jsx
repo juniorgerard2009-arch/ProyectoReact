@@ -1,122 +1,110 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import Navbar from './components/navbar';
+import AlumnoCard from './components/AlumnoCard';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="bg-light min-vh-100 pb-5">
+      <Navbar />
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+      <div className="container">
+        <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-center bg-white p-4 rounded-4 shadow-sm mb-4">
+          <div>
+            <h2 className="fw-bold text-dark mb-1">Directorio de Alumnos</h2>
+            <p className="text-muted mb-0 small">
+              Gestión general de estudiantes inscritos • <strong>15 registros</strong>
+            </p>
+          </div>
+          <div className="mt-3 mt-md-0">
+            <button className="btn btn-primary rounded-pill px-4 fw-semibold shadow-sm">
+              + Nuevo Alumno
+            </button>
+          </div>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <div className="row">
+          <AlumnoCard
+            nombre="Daniel Puccio"
+            carrera="Desarrollo de Software"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Maria Perez"
+            carrera="Diseño Gráfico"
+            estado="Inactivo"
+          />
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administración Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Lucía Fernández"
+            carrera="Mecatrónica Industrial"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Jorge Quispe"
+            carrera="Soporte y Mantenimiento de Equipos"
+            estado="Inactivo"
+          />
+          <AlumnoCard
+            nombre="Valeria Torres"
+            carrera="Seguridad Industrial y Prevención de Riesgos"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Andrés Huamán"
+            carrera="Electricidad Industrial"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Camila Rojas"
+            carrera="Ingeniería de Software con IA"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Mateo Silva"
+            carrera="Mecánica Automotriz"
+            estado="Inactivo"
+          />
+
+          <AlumnoCard
+            nombre="Sofía Paredes"
+            carrera="Logística y Almacenes"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Diego Vargas"
+            carrera="Redes y Seguridad Informática"
+            estado="Inactivo"
+          />
+          <AlumnoCard
+            nombre="Elena Castro"
+            carrera="Control de Calidad y Procesos"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Fernando Díaz"
+            carrera="Soldadura Estructural"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Gabriela Morales"
+            carrera="Diseño Gráfico Digital"
+            estado="Matriculado"
+          />
+          <AlumnoCard
+            nombre="Ricardo Flores"
+            carrera="Electrónica Industrial"
+            estado="Inactivo"
+          />
+        </div>
+      </div>
+    </div>
+  );
 }
 
-export default App
+export default App;
